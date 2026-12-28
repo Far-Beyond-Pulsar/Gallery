@@ -22,3 +22,27 @@ A gallery of images of pulsar engine.
 <img width="3439" height="1439" alt="11591" src="https://github.com/user-attachments/assets/fedc93f5-da46-4dcd-a4bd-49b259ca3881" />
 <img width="3392" height="1440" alt="11658" src="https://github.com/user-attachments/assets/bcf8150d-851c-4cc4-805e-b2a08323b36e" />
 <img width="1608" height="490" alt="11659" src="https://github.com/user-attachments/assets/4c3e3642-c10c-4512-b435-19d6e3df1ef8" />
+
+## Voxel worlds
+
+The engine's voxel terrain, December 2026.
+
+<img width="960" height="540" alt="A stone arch in the sea, seen from the beach" src="images/voxel-islands.png" />
+
+The Islands world: a voxel beach, the ocean and a stone arch.
+
+<img width="960" height="540" alt="A dense forest of voxel trees up to the hills" src="images/voxel-islands-forest.png" />
+
+Islands from the air. Every tree is made of voxels.
+
+<img width="960" height="540" alt="A red desert with dark stone pillars in the haze" src="images/voxel-red-desert.png" />
+
+The Red Desert world, with stone pillars in the haze.
+
+<img width="960" height="540" alt="A white plain of ice with arches on the horizon" src="images/voxel-ice-world.png" />
+
+The Ice world and its arches.
+
+<img width="960" height="540" alt="A 30 m ball of ground taken out of a meadow, in four frames" src="images/voxel-crater.gif" />
+
+A 30 m ball dug out of a meadow on an RTX 3060, slowed down: the frame before, then one frame, five frames and a second later.
