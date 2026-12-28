@@ -46,3 +46,9 @@ The Ice world and its arches.
 <img width="960" height="540" alt="A 30 m ball of ground taken out of a meadow, in four frames" src="images/voxel-crater.gif" />
 
 A 30 m ball dug out of a meadow on an RTX 3060, slowed down: the frame before, then one frame, five frames and a second later.
+
+## Statues at night
+
+<img width="960" height="540" alt="A courtyard at night: a temple, statues, dragons and fire bowls in front of a dark forest" src="images/courtyard-night.png" />
+
+The courtyard of our virtual geometry test scene, December 2026. The dragons and statues are 3D scans from the [Stanford 3D Scanning Repository](https://graphics.stanford.edu/data/3Dscanrep/), credit: Stanford Computer Graphics Laboratory. The marble and the forest's trees are CC0 assets from [Poly Haven](https://polyhaven.com).
