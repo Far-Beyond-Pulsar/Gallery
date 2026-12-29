@@ -55,9 +55,21 @@ A flight over the voxel Earth, from a meadow to the coast, on an RTX 4090. The l
 
 Inside a wood of the voxel Earth, with light in the shade under the leaves.
 
+<img width="598" height="348" alt="Clear green shallows with light dancing on the sand, and a dark blue sea behind" src="images/sea-shallows.png" />
+
+The sea of the voxel Earth, from clear shallows to deep water.
+
 ## Planets and their weather
 
-The same voxel planets from high up, with clouds from their simulated weather, on an RTX 4090.
+Planets from the ground to orbit, with clouds from their simulated weather, on an RTX 4090.
+
+<img width="960" height="391" alt="Golden hills under a blue sky with a few clouds in low sunlight" src="images/evening-clouds.png" />
+
+Low sun over the hills of the voxel Earth.
+
+<img width="960" height="391" alt="Long ridges of hills with deep shadows, reaching to a hazy horizon" src="images/evening-hills.png" />
+
+The same light from about 5 km up.
 
 <img width="960" height="391" alt="The round edge of a planet with green and brown land, dark seas and long white clouds" src="images/planet-from-3000km.png" />
 
@@ -71,9 +83,21 @@ Low sun over the mountains, from 40 km up.
 
 From the same height by day, where the blue of the air fades into space. The light of the air is computed, not painted.
 
+<img width="960" height="540" alt="Dark stone pillars on red sand under glowing orange clouds" src="images/red-desert-pillars.png" />
+
+The Red Desert world, with stone pillars under its orange clouds.
+
+<img width="960" height="540" alt="Soft orange clouds seen from just above, with their shadows on the red ground" src="images/red-desert-above-the-clouds.png" />
+
+Just above those clouds, at 3.5 km, with their shadows on the ground.
+
 <img width="960" height="540" alt="A broken cover of orange clouds with the red ground and craters showing through the gaps" src="images/red-desert-clouds.png" />
 
-Dust-coloured clouds over the Red Desert world, from 12 km.
+The same clouds from 12 km.
+
+<img width="960" height="391" alt="Cream-coloured clouds with brown gaps under a deep blue sky" src="images/jupiter-clouds.png" />
+
+Over the clouds of a planet like Jupiter, where brown decks show through the gaps. It is all sky, with no ground below.
 
 ## Statues at night
 
