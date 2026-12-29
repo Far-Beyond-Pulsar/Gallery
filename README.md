@@ -55,6 +55,26 @@ A flight over the voxel Earth, from a meadow to the coast, on an RTX 4090. The l
 
 Inside a wood of the voxel Earth, with light in the shade under the leaves.
 
+## Planets and their weather
+
+The same voxel planets from high up, with clouds from their simulated weather, on an RTX 4090.
+
+<img width="960" height="391" alt="The round edge of a planet with green and brown land, dark seas and long white clouds" src="images/planet-from-3000km.png" />
+
+The voxel Earth from 3,000 km. The land, the seas and the clouds are the ones you can fly down to.
+
+<img width="960" height="391" alt="Mountains in warm low light under a blue line of air and a black sky with stars" src="images/planet-low-sun-from-40km.png" />
+
+Low sun over the mountains, from 40 km up.
+
+<img width="960" height="390" alt="Brown land with snowy peaks and small clouds, and the blue of the air fading into a starry sky" src="images/planet-edge-of-the-air.png" />
+
+From the same height by day, where the blue of the air fades into space. The light of the air is computed, not painted.
+
+<img width="960" height="540" alt="A broken cover of orange clouds with the red ground and craters showing through the gaps" src="images/red-desert-clouds.png" />
+
+Dust-coloured clouds over the Red Desert world, from 12 km.
+
 ## Statues at night
 
 <img width="960" height="540" alt="A courtyard at night: a temple, statues, dragons and fire bowls in front of a dark forest" src="images/courtyard-night.png" />
