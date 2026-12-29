@@ -51,6 +51,10 @@ A 30 m ball dug out of a meadow on an RTX 3060, slowed down: the frame before, t
 
 A flight over the voxel Earth, from a meadow to the coast, on an RTX 4090. The land, the grass and the sea are all generated.
 
+<img width="640" height="372" alt="Under the trees of a voxel wood: a thick trunk in the sun, green leaves and dark grass in the shade" src="images/voxel-in-the-wood.png" />
+
+Inside a wood of the voxel Earth, with light in the shade under the leaves.
+
 ## Statues at night
 
 <img width="960" height="540" alt="A courtyard at night: a temple, statues, dragons and fire bowls in front of a dark forest" src="images/courtyard-night.png" />
@@ -62,3 +66,7 @@ The courtyard of our virtual geometry test scene, December 2026. The dragons and
 <img width="960" height="540" alt="A pool of lava with bright cracks between darker plates, lighting a wall and a pillar at night" src="images/lava-at-night.png" />
 
 A pool of lava at night, December 2026. It is simulated by the engine's fluid system, and it is what lights the wall and the pillar.
+
+<img width="960" height="540" alt="A wide fire at night, with an orange glow on the ground and on the wall behind it" src="images/fire-at-night.png" />
+
+A pool of burning oil at night, from the same fluid system. The flames light the ground and the wall, and the pillar on the left throws shadows.
