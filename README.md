@@ -52,3 +52,9 @@ A 30 m ball dug out of a meadow on an RTX 3060, slowed down: the frame before, t
 <img width="960" height="540" alt="A courtyard at night: a temple, statues, dragons and fire bowls in front of a dark forest" src="images/courtyard-night.png" />
 
 The courtyard of our virtual geometry test scene, December 2026. The dragons and statues are 3D scans from the [Stanford 3D Scanning Repository](https://graphics.stanford.edu/data/3Dscanrep/), credit: Stanford Computer Graphics Laboratory. The marble and the forest's trees are CC0 assets from [Poly Haven](https://polyhaven.com).
+
+## Fluids
+
+<img width="960" height="540" alt="A pool of lava with bright cracks between darker plates, lighting a wall and a pillar at night" src="images/lava-at-night.png" />
+
+A pool of lava at night, December 2026. It is simulated by the engine's fluid system, and it is what lights the wall and the pillar.
