@@ -47,6 +47,10 @@ The Ice world and its arches.
 
 A 30 m ball dug out of a meadow on an RTX 3060, slowed down: the frame before, then one frame, five frames and a second later.
 
+<img width="640" height="372" alt="A low flight from a meadow over dry hills to a blue bay with sandy shores" src="images/voxel-flight-to-the-coast.gif" />
+
+A flight over the voxel Earth, from a meadow to the coast, on an RTX 4090. The land, the grass and the sea are all generated.
+
 ## Statues at night
 
 <img width="960" height="540" alt="A courtyard at night: a temple, statues, dragons and fire bowls in front of a dark forest" src="images/courtyard-night.png" />
