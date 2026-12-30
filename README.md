@@ -63,6 +63,14 @@ The sea of the voxel Earth, from clear shallows to deep water.
 
 A small house of voxels, with its path and fence, in the grass of a voxel meadow.
 
+<img width="960" height="540" alt="The same voxel house on dark stone ground with puddles that mirror a grey sky" src="images/voxel-house-in-the-rain.png" />
+
+The same house in the rain, on bare stone. The rain wets the ground and leaves puddles, with small rings where drops land.
+
+<img width="960" height="540" alt="A line of footprints and two deep ruts in smooth snow, with dark bushes on the hills behind" src="images/tracks-in-snow.png" />
+
+Footprints and ruts pressed into the snow of a voxel world. Mud and sand keep tracks too.
+
 ## Planets and their weather
 
 Planets from the ground to orbit, with clouds from their simulated weather, on an RTX 4090.
