@@ -59,6 +59,10 @@ Inside a wood of the voxel Earth, with light in the shade under the leaves.
 
 The sea of the voxel Earth, from clear shallows to deep water.
 
+<img width="960" height="540" alt="A small voxel house with a red roof, a stone path and a wooden fence in tall grass" src="images/voxel-house.png" />
+
+A small house of voxels, with its path and fence, in the grass of a voxel meadow.
+
 ## Planets and their weather
 
 Planets from the ground to orbit, with clouds from their simulated weather, on an RTX 4090.
@@ -70,6 +74,14 @@ Low sun over the hills of the voxel Earth.
 <img width="960" height="391" alt="Long ridges of hills with deep shadows, reaching to a hazy horizon" src="images/evening-hills.png" />
 
 The same light from about 5 km up.
+
+<img width="960" height="391" alt="The sun behind thin streaks of cloud, over hazy hills on one side and dark blue lakes on the other" src="images/sun-over-the-lakes.png" />
+
+Looking towards the low sun from high up, with small clouds below and lakes on the right.
+
+<img width="960" height="423" alt="Dark hills with violet mist in the valleys between them, and one long ridge lit orange by the first sun" src="images/mist-at-dawn.png" />
+
+Dawn over the voxel Earth. Mist from the simulated weather lies in the valleys, while the first sun reaches the ridge.
 
 <img width="960" height="391" alt="The round edge of a planet with green and brown land, dark seas and long white clouds" src="images/planet-from-3000km.png" />
 
