@@ -171,7 +171,7 @@ A tree in the courtyard of the same palace. Both pictures use Sponza (2022) by F
 
 <img width="960" height="389" alt="A stepped stone pyramid with steep stairs, between dark green hills under a blue sky" src="images/pyramid.jpg" />
 
-A stepped pyramid between hills.
+A stepped pyramid between hills, from the Jungle Ruins scene in the same [Intel samples library](https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html), under a Creative Commons Attribution licence.
 
 ## Fluids
 
