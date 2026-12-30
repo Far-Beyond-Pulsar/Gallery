@@ -61,7 +61,7 @@ The sea of the voxel Earth, from clear shallows to deep water.
 
 <img width="640" height="360" alt="A wave rises off a sandy beach, breaks along its crest and rolls in, leaving a net of foam behind it" src="images/breaking-waves.gif" />
 
-A wave breaking on a beach of the voxel Earth, at twice the speed. This is work in progress: breaking waves for round planets are not in the engine yet.
+A wave breaking on a beach of the voxel Earth, at twice the speed.
 
 <img width="960" height="540" alt="A line of white foam rolling over green water towards a sandy beach, with the next waves behind it" src="images/breaking-wave.jpg" />
 
