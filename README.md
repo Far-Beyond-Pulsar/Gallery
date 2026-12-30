@@ -149,6 +149,30 @@ Over the clouds of a planet like Jupiter, where brown decks show through the gap
 
 The courtyard of our virtual geometry test scene, December 2026. The dragons and statues are 3D scans from the [Stanford 3D Scanning Repository](https://graphics.stanford.edu/data/3Dscanrep/), credit: Stanford Computer Graphics Laboratory. The marble and the forest's trees are CC0 assets from [Poly Haven](https://polyhaven.com).
 
+## Scenes
+
+Test scenes the engine is measured in, December 2026.
+
+<img width="960" height="540" alt="The inside of a space station: two bright lamps, dark machinery and a glossy floor with blue reflections" src="images/zero-day.jpg" />
+
+A hall full of machinery. The scene is [Zero-Day](https://developer.nvidia.com/orca/beeple-zero-day) by Mike Winkelmann (Beeple), from NVIDIA's Open Research Content Archive, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+<img width="960" height="540" alt="A dim cathedral with rows of wooden benches, a chequered floor, candles on the altar and coloured windows" src="images/cathedral.jpg" />
+
+Our own cathedral, lit by candles and coloured windows.
+
+<img width="960" height="540" alt="Heavy red and blue woven curtains in the sun, in front of a dark stone hall" src="images/sponza-curtains.jpg" />
+
+Woven curtains in the sun, in the Sponza palace.
+
+<img width="960" height="540" alt="A tall dark green tree in a stone courtyard with two floors of arches" src="images/sponza-tree.jpg" />
+
+A tree in the courtyard of the same palace. Both pictures use Sponza (2022) by Frank Meinl and Anton Kaplanyan, with the curtain and tree add-ons, from the [Intel Graphics Research Samples Library](https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html), under a Creative Commons Attribution licence. The curtains are by Katica Putica, Cristiano Siqueira, Timothy Heath, Justin Prazen, Sebastian Herholz, Bruce Cherniak and Anton Kaplanyan.
+
+<img width="960" height="389" alt="A stepped stone pyramid with steep stairs, between dark green hills under a blue sky" src="images/pyramid.jpg" />
+
+A stepped pyramid between hills.
+
 ## Fluids
 
 <img width="960" height="540" alt="A pool of lava with bright cracks between darker plates, lighting a wall and a pillar at night" src="images/lava-at-night.png" />
