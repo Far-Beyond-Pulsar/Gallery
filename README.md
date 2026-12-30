@@ -59,6 +59,18 @@ Inside a wood of the voxel Earth, with light in the shade under the leaves.
 
 The sea of the voxel Earth, from clear shallows to deep water.
 
+<img width="640" height="360" alt="A wave rises off a sandy beach, breaks along its crest and rolls in, leaving a net of foam behind it" src="images/breaking-waves.gif" />
+
+A wave breaking on a beach of the voxel Earth, at twice the speed. This is work in progress: breaking waves for round planets are not in the engine yet.
+
+<img width="960" height="540" alt="A line of white foam rolling over green water towards a sandy beach, with the next waves behind it" src="images/breaking-wave.jpg" />
+
+The same beach a few versions into that work, with ragged foam behind the front of the wave.
+
+<img width="960" height="540" alt="Tall voxel grass with yellow flowers in front of a sandy beach and a dark blue sea with waves" src="images/beach-from-the-grass.jpg" />
+
+The waves seen from the grass behind the beach.
+
 <img width="960" height="540" alt="A small voxel house with a red roof, a stone path and a wooden fence in tall grass" src="images/voxel-house.png" />
 
 A small house of voxels, with its path and fence, in the grass of a voxel meadow.
