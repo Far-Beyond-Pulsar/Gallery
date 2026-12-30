@@ -71,6 +71,18 @@ The same house in the rain, on bare stone. The rain wets the ground and leaves p
 
 Footprints and ruts pressed into the snow of a voxel world. Mud and sand keep tracks too.
 
+<img width="912" height="513" alt="Footprints and wheel tracks crossing rippled sand in warm light" src="images/tracks-in-sand.png" />
+
+Footprints and wheel tracks in dry sand, across its wind ripples.
+
+<img width="960" height="514" alt="Rows of sand dunes with dark shaded sides under a cloudy blue sky" src="images/dunes-after-a-storm.png" />
+
+Dunes after a storm has moved them.
+
+<img width="960" height="540" alt="Grey asteroids with round craters in front of a black sky with stars" src="images/smooth-asteroids.png" />
+
+Voxel asteroids with a smooth surface. You can stand on them and dig into them, like the ones made of blocks.
+
 ## Planets and their weather
 
 Planets from the ground to orbit, with clouds from their simulated weather, on an RTX 4090.
