@@ -123,7 +123,7 @@ The same light from about 5 km up.
 
 Looking towards the low sun from high up, with small clouds below and lakes on the right.
 
-<img width="960" height="423" alt="Dark hills with violet mist in the valleys between them, and one long ridge lit orange by the first sun" src="images/mist-at-dawn.png" />
+<img width="960" height="529" alt="Rows of green hills standing in violet mist, with the far ridges lit gold by the first sun under a clear sky" src="images/mist-at-dawn.jpg" />
 
 Dawn over the voxel Earth. Mist from the simulated weather lies in the valleys, while the first sun reaches the ridge.
 
