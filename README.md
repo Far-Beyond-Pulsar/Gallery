@@ -73,7 +73,7 @@ The waves seen from the grass behind the beach.
 
 <img width="640" height="360" alt="A wave comes along the shore, curls over into a hollow tube beside the camera and throws up white spray" src="images/curling-waves.gif" />
 
-A wave curling over and throwing spray, seen from the water. This is work in progress: the curl and the spray are not in the engine yet.
+A wave curling over and throwing spray, seen from the water.
 
 <img width="960" height="540" alt="A clear green wave curling over next to white foam, with a cloud of spray and a grassy shore behind" src="images/curling-wave.jpg" />
 
@@ -81,7 +81,7 @@ The moment the same wave falls over. You can see the sea floor through its lip.
 
 <img width="960" height="536" alt="A winding coast from the air: lines of white surf, green shallows and dry hills in the haze" src="images/coast-from-above.jpg" />
 
-Lines of surf along a coast of the voxel Earth. Drawing them this far away is work in progress too.
+Lines of surf along a coast of the voxel Earth.
 
 <img width="960" height="540" alt="A small voxel house with a red roof, a stone path and a wooden fence in tall grass" src="images/voxel-house.png" />
 
