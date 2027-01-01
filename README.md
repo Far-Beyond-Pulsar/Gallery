@@ -194,3 +194,7 @@ A pool of lava at night, December 2026. It is simulated by the engine's fluid sy
 <img width="960" height="540" alt="A wide fire at night, with an orange glow on the ground and on the wall behind it" src="images/fire-at-night.png" />
 
 A pool of burning oil at night, from the same fluid system. The flames light the ground and the wall, and the pillar on the left throws shadows.
+
+<img width="640" height="360" alt="Three wooden rafts on a dark blue sea, each tilted differently by the wave under it, with sun glinting on the water" src="images/rafts-on-waves.jpg" />
+
+Three rafts riding the waves of an open sea, drawn on a Mac. Each one rises, sinks and tilts with the water under it.
