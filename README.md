@@ -185,6 +185,18 @@ A tree in the courtyard of the same palace. Both pictures use Sponza (2022) by F
 
 A stepped pyramid between hills, from the Jungle Ruins scene in the same [Intel samples library](https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html), under a Creative Commons Attribution licence.
 
+<img width="960" height="540" alt="A town seen from above in daylight: blocks of brick buildings and straight streets that run far into the distance" src="images/town-with-far-places.jpg" />
+
+A town that streams in as you move through it, drawn with DirectX 12. Only the blocks near the camera are fully loaded; one simple baked stand-in per square of the level shows the far ones.
+
+<img width="960" height="540" alt="The same town from the same place, with fewer buildings toward the horizon and empty ground beyond them" src="images/town-without-far-places.jpg" />
+
+The same view with the stand-ins turned off: the far end of the town is missing.
+
+<img width="960" height="540" alt="A street in the same town, with brick buildings on both sides and a road running into the distance" src="images/town-street.jpg" />
+
+The same town from one of its streets.
+
 ## Fluids
 
 <img width="960" height="540" alt="A pool of lava with bright cracks between darker plates, lighting a wall and a pillar at night" src="images/lava-at-night.png" />
